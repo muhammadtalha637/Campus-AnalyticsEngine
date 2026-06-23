@@ -1,0 +1,8 @@
+code,title,credits,seats,prereq
+CS101,Programming Fundamentals,3,40,NONE
+CS102,Object Oriented Programming,3,35,CS101
+MA101,Calculus I,3,45,NONE
+CS201,Data Structures,3,30,CS102
+AI101,Introduction to AI,3,40,NONE
+CS150,Discrete Mathematics,3,40,NONE
+AI201,Machine Learning,3,30,AI101

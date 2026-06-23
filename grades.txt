@@ -1,0 +1,7 @@
+roll,course_code,semester,weighted_total,gpa_points,letter_grade
+BSAI-24-001,CS101,Fall2024,88.50,4.0,A
+BSAI-24-002,CS101,Fall2024,72.00,3.0,B
+BSAI-24-003,CS101,Fall2024,55.00,1.0,D
+BSAI-24-004,CS101,Fall2024,81.00,3.5,B+
+BSAI-24-006,CS101,Fall2024,79.00,3.0,B
+BSAI-23-001,CS101,Spring2024,91.00,4.0,A

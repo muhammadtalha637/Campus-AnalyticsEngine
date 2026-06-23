@@ -1,0 +1,9 @@
+roll,name,dept,cgpa,status
+BSAI-24-001,Ali Hassan,AI,3.85,active
+BSAI-24-002,Sara Khan,AI,3.60,active
+BSAI-24-003,Bilal Ahmed,AI,2.90,active
+BSAI-24-004,Fatima Noor,AI,3.10,active
+BSAI-24-005,Usman Malik,AI,2.50,active
+BSAI-23-001,Zara Sheikh,AI,3.75,active
+BSAI-23-002,Hamza Raza,AI,1.80,inactive
+BSAI-24-006,Ayesha Tariq,AI,3.45,active

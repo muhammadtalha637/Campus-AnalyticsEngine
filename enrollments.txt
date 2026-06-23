@@ -1,0 +1,15 @@
+roll,course_code,semester,status
+BSAI-24-001,CS101,Fall2024,enrolled
+BSAI-24-001,MA101,Fall2024,enrolled
+BSAI-24-001,AI101,Fall2024,enrolled
+BSAI-24-002,CS101,Fall2024,enrolled
+BSAI-24-002,MA101,Fall2024,enrolled
+BSAI-24-003,CS101,Fall2024,enrolled
+BSAI-24-003,AI101,Fall2024,enrolled
+BSAI-24-004,CS101,Fall2024,enrolled
+BSAI-24-004,MA101,Fall2024,enrolled
+BSAI-24-005,CS101,Fall2024,enrolled
+BSAI-24-006,CS101,Fall2024,enrolled
+BSAI-24-006,MA101,Fall2024,enrolled
+BSAI-23-001,CS102,Fall2024,enrolled
+BSAI-23-001,CS201,Fall2024,enrolled
